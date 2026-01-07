@@ -1,0 +1,7 @@
+{
+  "name": "AgroScan AI",
+  "description": "Instantly detect plant diseases and get treatment recommendations using advanced AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
